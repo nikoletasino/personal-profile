@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/personal-profile/static/css/main.5cf489f0.css",
+    "main.js": "/personal-profile/static/js/main.42d7ac98.js",
+    "static/media/nikoleta.jpg": "/personal-profile/static/media/nikoleta.b5a1b4f71be7fb7b0a84.jpg",
+    "index.html": "/personal-profile/index.html",
+    "main.5cf489f0.css.map": "/personal-profile/static/css/main.5cf489f0.css.map",
+    "main.42d7ac98.js.map": "/personal-profile/static/js/main.42d7ac98.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5cf489f0.css",
+    "static/js/main.42d7ac98.js"
+  ]
+}
